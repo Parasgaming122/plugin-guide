@@ -1,0 +1,26 @@
+languages:
+  zh:
+    name: "Chinese"
+    url: "https://raw.githubusercontent.com/Parasgaming122/plugin-guide/refs/heads/ex-source/zh/index.yaml"
+  mtl:
+    name: "Mtl"
+    url: "https://raw.githubusercontent.com/Parasgaming122/plugin-guide/refs/heads/ex-source/mtl/index.yaml"
+libraries:
+  - id: "eightnovel"
+    url: "https://raw.githubusercontent.com/Parasgaming122/plugin-guide/refs/heads/ex-source/libs/family/eightnovel.lua"
+    sha256: "9f1e6cf738166108ba4e4ec253430d87fd0fddc663199ead8b10de33fa8dd3eb"
+  - id: "catalog"
+    url: "https://raw.githubusercontent.com/Parasgaming122/plugin-guide/refs/heads/ex-source/libs/helpers/catalog.lua"
+    sha256: "523ce16ca30baea3f2722b4ef4da487e205202b9df66a3f8e2bd3586e10e04f4"
+  - id: "content"
+    url: "https://raw.githubusercontent.com/Parasgaming122/plugin-guide/refs/heads/ex-source/libs/helpers/content.lua"
+    sha256: "6c5975c91e4c85fafc86551f189ca0236d7ab5981051b3a4ec0979347540d3b0"
+  - id: "fetch"
+    url: "https://raw.githubusercontent.com/Parasgaming122/plugin-guide/refs/heads/ex-source/libs/helpers/fetch.lua"
+    sha256: "cb1425b57807598f655b7bb266c76d65ce695add56681ac9e751406f6ab7293a"
+  - id: "meta"
+    url: "https://raw.githubusercontent.com/Parasgaming122/plugin-guide/refs/heads/ex-source/libs/helpers/meta.lua"
+    sha256: "1a2c7b77b22a05cb334e2e809a16cbe3eb71ca98a11d99ea607573ee63823999"
+  - id: "urls"
+    url: "https://raw.githubusercontent.com/Parasgaming122/plugin-guide/refs/heads/ex-source/libs/helpers/urls.lua"
+    sha256: "3ad137a25ac5165bc20dadad23b7f60c42bd3289bd9e38f59bccc6dc5d040d33"
